@@ -57,7 +57,7 @@
 		<dependency>
 			<groupId>io.github.vsvyatski</groupId>
 			<artifactId>spring-content-fs-boot-starter</artifactId>
-			<version>4.0.2</version>
+			<version>4.1.0</version>
 			<scope>compile</scope>
 		</dependency>
 		<dependency>
